@@ -1,0 +1,123 @@
+.rewards {
+    padding: 0 2rem;
+    text-align: center;
+
+    .container {
+        margin: 0 auto;
+
+        .section-title {
+            font-size: clamp(var(--fz-lg), 7vw, var(--fz-xl));
+            color: #ab2024;
+            margin-bottom: 1.5rem;
+        }
+
+        .rewards-grid {
+            margin-bottom: 2.5rem;
+        }
+
+        .reward-card {
+            display: flex;
+            justify-content: center;
+            border-radius: 16px;
+            gap: 2rem;
+            overflow: hidden;
+            text-align: left;
+
+            &:nth-child(2) {
+                .reward-content {
+                    padding: 1.5rem 1.5rem 0;
+                }
+            }
+
+            video,
+            img {
+                width: 40%;
+                max-width: 650px;
+            }
+
+            video {
+                height: auto;
+            }
+
+            img {
+                height: 100%;
+                object-fit: cover;
+            }
+
+            .reward-content {
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                padding: 0 1.5rem ;
+                max-width: 60%;
+
+                .marker {
+                    margin-bottom: 0.5rem;
+                }
+
+                p {
+                    max-width: 540px;
+                }
+
+                h3 {
+                    font-size: var(--fz-md);
+                    color: #ab2024;
+                    margin-bottom: 0.5rem;
+                }
+
+                .subtext {
+                    color: #000;
+                    margin-bottom: 0.8rem;
+                }
+
+                p {
+                    font-size: var(--fz-md);
+                    color: #000;
+                }
+            }
+        }
+
+        .more-link {
+            display: inline-block;
+            color: #ab2024;
+            font-weight: 600;
+            text-decoration: none;
+            font-size: 1rem;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+}
+
+// mobile media queries
+@media (max-width: 599px) {
+    .rewards {
+        padding-inline: 1rem !important;
+
+        .container {
+            .reward-card {
+                flex-direction: column;
+                gap: 0 !important;
+
+                video,
+                img {
+                    width: 100% !important;
+                    margin-bottom: 0.7rem;
+                }
+
+                .reward-content {
+                    max-width: 100% !important;
+                    padding: 1.5rem 0 0 !important;
+
+                    h3,
+                    p {
+                        margin-bottom: 1rem;
+                        max-width: 100% !important;
+                    }
+                }
+            }
+        }
+    }
+}

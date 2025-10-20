@@ -1,0 +1,110 @@
+.quiz-instructions-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80svh;
+    padding: 1rem;
+    background-color: #ab2024;
+
+    .quiz-card {
+        padding: 2.5rem;
+        max-width: 80%;
+        color: #3e3e3e;
+        border-radius: 22px;
+        background-color: #fff;
+        border: 1px solid #aaa;
+        box-shadow: 0 4px 49px 0 rgba(0, 0, 0, 0.11);
+
+        .spacer {
+            margin-bottom: 1rem;
+
+            span {
+                color: #ab2024;
+            }
+        }
+
+        h2 {
+            color: #ab2024;
+            margin-bottom: 1rem;
+        }
+
+        > span {
+            text-align: left;
+            margin-top: 1.5rem;
+        }
+
+        p {
+            text-align: left;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        ul {
+            text-align: left;
+            margin-left: 1.2rem;
+            li {
+                margin-bottom: 1rem;
+                font-size: 0.95rem;
+            }
+        }
+
+        .answer-gifs {
+            display: flex;
+            justify-content: start;
+            gap: 3rem;
+            margin-top: 2rem;
+            margin-left: 3.5rem;
+
+            .gif-item {
+                text-align: center;
+
+                p {
+                    margin-bottom: 0.5rem;
+                    font-weight: 500;
+                }
+
+                img {
+                    width: 120px;
+                    height: auto;
+                }
+            }
+        }
+
+        .start-btn {
+            display: block;
+            padding: 0.5rem 1.5rem;
+            font-size: 1rem;
+            cursor: pointer;
+            margin-top: 3rem;
+            margin-inline: auto;
+            border-radius: 12px;
+            width: fit-content;
+            color: #fff;
+            background: var(--Primary, #ab2024);
+            box-shadow: 0 4px 49px 0 rgba(0, 0, 0, 0.16);
+            transition: background-color 0.3s ease;
+
+            &:hover {
+                background-color: #991b1b;
+            }
+        }
+    }
+
+    @media screen and (max-width: 599px) {
+        & {
+            .quiz-card {
+                max-width: 100% !important;
+
+                .answer-gifs {
+                    margin-left: 0 !important;
+                    gap: 1.5rem;
+                }
+            }
+        }
+    }
+}
+
+.returning-state {
+    height: 80svh;
+}

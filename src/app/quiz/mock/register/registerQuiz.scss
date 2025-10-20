@@ -1,0 +1,162 @@
+.practice-quiz-container {
+    background: url('/images/bg.png') no-repeat center top / cover;
+    padding-bottom: 3rem;
+
+    > div {
+        text-align: center;
+        margin-inline: auto;
+
+        .hero-content-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            aspect-ratio: 16 / 5;
+            padding-top: 4rem;
+            position: relative;
+
+            .quizRegister-video {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                z-index: 1;
+            }
+
+            > *:not(.quizRegister-video) {
+                position: relative;
+                z-index: 10;
+            }
+
+            h1 {
+                font-size: var(--fz-2xl);
+                color: #ab2024;
+                margin-bottom: 2.5rem;
+            }
+
+            .subtitle {
+                font-size: var(--fz-sm);
+                margin-bottom: 0.5rem;
+                color: #3e3e3e;
+                font-weight: 590;
+            }
+
+            .label {
+                font-size: var(--fz-sm);
+                font-weight: 590;
+                margin-bottom: 2.5rem;
+                color: #3e3e3e;
+            }
+        }
+
+        .grade-selector-container {
+            width: 100%;
+            max-width: 750px;
+            margin-inline: auto;
+        }
+
+        .quiz-form {
+            margin-inline: auto;
+            margin-top: 3rem;
+            max-width: 40%;
+
+            .form-caption {
+                font-size: var(--fz-sm);
+                color: #3e3e3e;
+                margin-bottom: 1rem;
+                text-align: left;
+                font-weight: 590;
+            }
+
+            .form-group {
+                text-align: left;
+                margin-bottom: 1.5rem;
+
+                label {
+                    display: block;
+                    margin-bottom: 0.35rem;
+                    font-weight: 500;
+                    font-size: 0.9rem;
+                    color: #3e3e3e;
+                }
+
+                input {
+                    width: 100%;
+                    padding: 0.75rem;
+                    border: 1px solid #d9d9d9;
+                    border-radius: 8px;
+                    font-size: 1rem;
+                    background-color: #f2f2f2;
+
+                    &::placeholder {
+                        color: #9e9e9e;
+                    }
+
+                    &:disabled {
+                        background-color: #f5f5f5;
+                        color: #666;
+                        cursor: not-allowed;
+                        user-select: none;
+                        pointer-events: none;
+                    }
+                }
+            }
+
+            .start-btn {
+                color: #fff;
+                font-weight: 600;
+                padding: 0.8rem 2rem;
+                border: none;
+                cursor: pointer;
+                font-size: 1rem;
+                border-radius: 12px;
+                background: var(--Primary, #ab2024);
+                box-shadow: 0 4px 49px 0 rgba(0, 0, 0, 0.16);
+                transition: all 300ms ease;
+
+                &:hover {
+                    background-color: #951c1f;
+                    transform: translateY(5px);
+                }
+
+                &:disabled {
+                    background-color: #ccc;
+                    border-color: #999;
+                    cursor: not-allowed;
+                    pointer-events: none;
+                    transform: none;
+                }
+            }
+        }
+    }
+
+    @media screen and (min-width: 600px) and (max-width: 1024px) {
+        & {
+            min-height: 70svh !important;
+        }
+    }
+
+    @media screen and (max-width: 599px) {
+        & {
+            > div {
+                .hero-content-wrapper {
+                    padding-top: 2rem !important;
+
+                    .grade-selector-container {
+                        max-width: 100% !important;
+                    }
+                }
+            }
+
+            .quiz-form {
+                max-width: 90% !important;
+
+                .start-btn {
+                    padding: 0.5rem 1.5rem !important;
+                }
+            }
+        }
+    }
+}

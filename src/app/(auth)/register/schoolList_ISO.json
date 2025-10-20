@@ -1,0 +1,5171 @@
+[
+    {
+        "country": "AE",
+        "schools": [
+            {
+                "City": "Abu Dhabi",
+                "school": "Abc Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Abu Dhabi Grammar School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Abu Dhabi Indian School - Muroor"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Abu Dhabi Indian School - Wathba"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Abu Dhabi International Private School - Mbz"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Abu Dhabi International Pvt"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Abu Dhabi International School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Abu Dhabi Island International Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Adnoc Schools - Madinat Zayed"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Adnoc Schools - Ruwais - Branch 2"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Adnoc Schools - Sas Al Nakhl"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Ain Al Fayedha School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Ain Al Khaleej Private"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Ain Al Khaleej Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Ajyal International School - Falah"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Ajyal International School - Mbz"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Adhwa Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Ain American Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Ain British Academy"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Ain English Speaking School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Ain Juniors Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Ain Juniors School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Andalus Private Academy"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Awael Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Azm School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Bashair Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Basma British School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Bateen School-Al Mushrif"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Bateen Scientific Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Dar Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Dhabiania Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Dhafra Private Academy"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Dhafra Private Schools"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Dhafra Private Schools - Mbz"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Dhafra Private Schools - Muwaiji"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Dhaher School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Ekhlass Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Eman Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Falah Academy - Al Danah"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Falah Academy - Khibeesi"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Falah Academy - Mbz"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Falah Academy Al Jimi"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Falah Academy Bani Yas"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Ghad School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Hamdaniya Grand Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Israa Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Ittihad National Private School - Falaj Hazza"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Ittihad National Private School - Khalifa"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Ittihad National Private School - Shakhbout"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Khalil International Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Majd School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Manara Private School - Mbz"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Manara Private School - Shamkhah"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Manhal International Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Marfaa International"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Minhaj Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Muneera Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Murooj Scientific Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Mutanabi School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Nahda National - Boys"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Nahda National - Girls"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Nahda National School For Boys"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Nahda National School For Girls"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Najah Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Qeyam School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Rabeeh Academy"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Rayaheen School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Reef School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Saad Indian School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Sanawbar School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Seddique Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Tafawwuq Al Ilmi Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Tharawat National Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Yahar Private School And Kg"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Al Yasat Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Aldar Academies-West Yas School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Alia International Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "American Community School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "American National School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Amity International School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Ashabal Al Quds Secondary Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Asian International Private School - Madinat Zayed"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Asian International Private School - Ruwais"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Aspen Heights British School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Australian School Of Abu Dhabi"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Bait Al Maqdes International Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Baniyas International Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Baraem Al Ain Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Baraem Al Ain Private Schools - Muwaiji"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Bateen World Academy"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Beaconhouse Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Belvedere British School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Bhavans Pearl Wisdom School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Bloom Academy - Al Ain"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Bloom Gardens School (Brighton College)"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Bright Riders School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "California American School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Canadian International School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Cranleigh School - Abu Dhabi"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Creative British School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Dar Al Uloom Private School - Baniyas"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Dar Al Uloom Private School - Falaj Hazza"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Darul Huda Islamic School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Diyafah International School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Dunes International School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Elite Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Emirates Education Academy"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Emirates Falcon International Private School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Emirates Future International Academy"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Emirates National"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Emirates National School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Emirates National Schools - Al Ain"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Emirates National Schools - Al Nahyan"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Emirates National Schools - Mbz"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Emirates Private British"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Emirates Private School - Ad"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Emirates Private School - Baniyas"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Emirates Private School - Muroor"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Emirates Private School - Muwaiji"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Future International Academy"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Future International School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Future Leaders International Private School - Baniyas"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Future Leaders International Private School - Madinat Zayed"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Gems American Academy"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Gems Cambridge International School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Gems United Indian School"
+            },
+            {
+                "City": "Abu Dhabi",
+                "school": "Gems World Academy"
+            },
+            {
+                "City": "Ajman",
+                "school": "City Private School"
+            },
+            {
+                "City": "Ajman",
+                "school": "International Indian School"
+            },
+            {
+                "City": "Ajman",
+                "school": "Habitat Private School - Al-jurf"
+            },
+            {
+                "City": "Ajman",
+                "school": "Habitat School - Al Tallah"
+            },
+            {
+                "City": "Ajman",
+                "school": "Wise Indian Academy"
+            },
+            {
+                "City": "Ajman",
+                "school": "Delhi Private School"
+            },
+            {
+                "City": "Ajman",
+                "school": "Woodlem Park School"
+            },
+            {
+                "City": "Ajman",
+                "school": "The Royal Academy"
+            },
+            {
+                "City": "Ajman",
+                "school": "Global Indian School Ajman"
+            },
+            {
+                "City": "Ajman",
+                "school": "Woodlem Park Al Hamidiya Private school"
+            },
+            {
+                "City": "Ajman",
+                "school": "Al Ameer English School"
+            },
+            {
+                "City": "Ajman",
+                "school": "East Point Indian International School"
+            },
+            {
+                "City": "Ajman",
+                "school": "Pakistan Islamia Higher Secondary School"
+            },
+            {
+                "City": "Ajman",
+                "school": "Metropolitan International school"
+            },
+            {
+                "City": "Al Ain",
+                "school": "Our Own English High School"
+            },
+            {
+                "City": "Al Ain",
+                "school": "Al Ain Juniors"
+            },
+            {
+                "City": "Al Ain",
+                "school": "BHAVANS PEARL WISDOM SCHOOL"
+            },
+            {
+                "City": "Al Ain",
+                "school": "AL SAAD INDIAN SCHOOL"
+            },
+            {
+                "City": "Al Ain",
+                "school": "Grace Valley Indian School"
+            },
+            {
+                "City": "Al Ain",
+                "school": "Indian PVT School"
+            },
+            {
+                "City": "Al Ain",
+                "school": "New Indian Model School"
+            },
+            {
+                "City": "Al Ain",
+                "school": "OASIS INTERNATIONAL PRIVATE"
+            },
+            {
+                "City": "Sharjah",
+                "school": "AL Ahliah Charity Pvt. School"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Ahliah Charity Pvt. School For Boys"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Ahliah Charity Pvt. School For Girls"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Ahliah Pvt. Schools LLC.BR1"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Amaal English High School (PVT)"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Amana Private School"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Ansar int.pvt.School"
+            },
+            {
+                "City": "Sharjah",
+                "school": "AL ANSAR NATIONAL PVT SCHOOL"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Bayan National School"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Bayan pvt. School"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Choueifat Int. school"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Dawha School LLC."
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Delta English School LLC."
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Dhaid Pvt. School"
+            },
+            {
+                "City": "Sharjah",
+                "school": "AL DHIA AL SCIENTIFIC PRIVATE SCHOOL LLC"
+            },
+            {
+                "City": "Sharjah",
+                "school": "AL DURRAH INTERNATIONAL SCHOOL LLC"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Istiqlal Private School L.L.C"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Itqan American School Pvt"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Kamal American Private INT School"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al kamal American Private NT School"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Marifa Int. Private School (American)"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Marifa Int. Private School (G.C.S.E)"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Mustaqbal Pvt. School"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Noor Int. School L.L.C"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Qemah Private School"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Resalah American International School LLC"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Resalah International private School of Science LLC"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Rowad British private school"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Rushed American Private School"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Sabah Indian Pvt. School"
+            },
+            {
+                "City": "Sharjah",
+                "school": "AL SALEH PRIVATE SCHOOL FOR GIRLS"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Shola Pvt. School LLC"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Shola Pvt.School LLC.BR1"
+            },
+            {
+                "City": "Sharjah",
+                "school": "AL TAFAWQ PRIVATE SCHOOL"
+            },
+            {
+                "City": "Sharjah",
+                "school": "AL ULLA PRIVATE SCHOOL LLC."
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Wahda (P.V.T) School LLC"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Al Zehour Private School LLC"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Alsedra Private School"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Ambassador School LLC"
+            },
+            {
+                "City": "Sharjah",
+                "school": "American Gulf School L.L.C"
+            },
+            {
+                "City": "Sharjah",
+                "school": "American Private School of Kalba"
+            },
+            {
+                "City": "Sharjah",
+                "school": "American School of Creative Science Pvt Per Person Company. LLC"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Amity Pvt. School LLC"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Aspam Indian Int. Pvt. School. LLC"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Australian International Pvt. School"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Beaconhouse Al Khaleej International School LLC"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Bhavans Pearl Wisdom School L.L.C"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Bin Khaldun Pvt. School"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Brilliant Int. Private School"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Darb Al Saada Private School"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Delhi Pvt.School LLC."
+            },
+            {
+                "City": "Sharjah",
+                "school": "East Coast Eng school"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Emirates American School"
+            },
+            {
+                "City": "Sharjah",
+                "school": "EMIRATES EDUCATIONAL CORPORATION EMIRATES PRIVATE SCHOOL L.L.C"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Emirates National School"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Emirates National Schools"
+            },
+            {
+                "City": "Sharjah",
+                "school": "ENGLISH PRIVATE SCHOOL OF KALBA"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Far Eastern Pvt. School"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Far Eastern Pvt.School"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Gems Cambridge International Private School Sharjah"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Gems Millennium Private School"
+            },
+            {
+                "City": "Sharjah",
+                "school": "Gems Westminster School Sharjah LLC"
+            },
+            {
+                "City": "Dubai",
+                "school": "Al Arqm Private School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Al Diyafah High School L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "Al Ittihad Private School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Al Ittihad Private School (Br)"
+            },
+            {
+                "City": "Dubai",
+                "school": "Al Maaref Private School L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "Al Mawakeb School Al Barsha L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "Al Mawakeb School Al Garhoud L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "Al Mawakeb School Al Khawaneej L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "Al Nibras International Private School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Al Rashid Al Saleh Private School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Al Sadiq Islamic English School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Al Salam Community School L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "Al Salam Private School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Al Shurooq Private School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Ambassador International Academy L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "Ambassador School"
+            },
+            {
+                "City": "Dubai",
+                "school": "American Academy for Girls"
+            },
+            {
+                "City": "Dubai",
+                "school": "American International School"
+            },
+            {
+                "City": "Dubai",
+                "school": "American School Dubai"
+            },
+            {
+                "City": "Dubai",
+                "school": "American School of Creative Science L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "Amity School L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "Apple International School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Arab Unity School L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "Arcadia British School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Australian International School - Dubai L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "Bloom World Academy L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "Brighton College Dubai L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "Buds Public School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Cambridge International School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Capital School L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "Collegiate International School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Credence High School L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "Crescent English School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Dar Al Marefa Private School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Deira International School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Deira Private School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Delhi Private School"
+            },
+            {
+                "City": "Dubai",
+                "school": "DEWA Academy"
+            },
+            {
+                "City": "Dubai",
+                "school": "Dove Green Private School L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "Dubai British School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Dubai British School Jumeirah Park"
+            },
+            {
+                "City": "Dubai",
+                "school": "Dubai Carmel School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Dubai College"
+            },
+            {
+                "City": "Dubai",
+                "school": "Dubai English Speaking College"
+            },
+            {
+                "City": "Dubai",
+                "school": "Dubai Gem Private School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Dubai Heights Academy"
+            },
+            {
+                "City": "Dubai",
+                "school": "Dubai International Academy Albarsha"
+            },
+            {
+                "City": "Dubai",
+                "school": "Dubai International Academy L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "Dubai International Private School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Dubai International Private School - Br"
+            },
+            {
+                "City": "Dubai",
+                "school": "Dubai Modern Education School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Dubai National School AlTwar L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "Dubai National School L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "Dubai Scholars Private School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Dunecrest American School L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "Durham School L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "Dwight School L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "Elite English School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Emirates International School L.L.C."
+            },
+            {
+                "City": "Dubai",
+                "school": "EMIRATES INTERNATIONAL SCHOOL MEADOWS"
+            },
+            {
+                "City": "Dubai",
+                "school": "English Language Private School"
+            },
+            {
+                "City": "Dubai",
+                "school": "Fairgreen International School L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "GEMS Al Khaleej International School - Dubai Branch"
+            },
+            {
+                "City": "Dubai",
+                "school": "GEMS Albarsha National School - Dubai Branch"
+            },
+            {
+                "City": "Dubai",
+                "school": "GEMS Dubai American Academy - Dubai Branch"
+            },
+            {
+                "City": "Dubai",
+                "school": "GEMS First Point School L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "GEMS Founders School - Dubai Branch"
+            },
+            {
+                "City": "Dubai",
+                "school": "GEMS Founders School Mizhar"
+            },
+            {
+                "City": "Dubai",
+                "school": "GEMS International School Al Khail L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "GEMS Legacy School - Dubai Branch"
+            },
+            {
+                "City": "Dubai",
+                "school": "GEMS Metropole School - Dubai Branch"
+            },
+            {
+                "City": "Dubai",
+                "school": "GEMS METROPOLE School, Al Waha"
+            },
+            {
+                "City": "Dubai",
+                "school": "GEMS Modern Academy"
+            },
+            {
+                "City": "Dubai",
+                "school": "GEMS New Millennium School L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "GEMS Our Own English High School"
+            },
+            {
+                "City": "Dubai",
+                "school": "GEMS Our Own Indian School"
+            },
+            {
+                "City": "Dubai",
+                "school": "GEMS Wellington Academy -Fze"
+            },
+            {
+                "City": "Dubai",
+                "school": "GEMS Wellington Academy Al Khail L.L.C"
+            },
+            {
+                "City": "Dubai",
+                "school": "GEMS Wellington International School - Dubai Branch"
+            },
+            {
+                "City": "Dubai",
+                "school": "GEMS Winchester School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Global English School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Global Indian International School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Grace Valley Indian School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Horizon Private School - Branch"
+            },
+            {
+                "City": "ADEK",
+                "school": "Horizon Private School (Moe) - Khalifa"
+            },
+            {
+                "City": "ADEK",
+                "school": "Ibn Khaldoun Private Science"
+            },
+            {
+                "City": "ADEK",
+                "school": "Indian School - Al Ain"
+            },
+            {
+                "City": "ADEK",
+                "school": "International Academic School"
+            },
+            {
+                "City": "ADEK",
+                "school": "International Community School"
+            },
+            {
+                "City": "ADEK",
+                "school": "International Community Schools - Danah"
+            },
+            {
+                "City": "ADEK",
+                "school": "International Community Schools - Falah"
+            },
+            {
+                "City": "ADEK",
+                "school": "International Community Schools - Khalidiyah"
+            },
+            {
+                "City": "ADEK",
+                "school": "International Community Schools - Khalifa"
+            },
+            {
+                "City": "ADEK",
+                "school": "International Community Schools - Mushrif"
+            },
+            {
+                "City": "ADEK",
+                "school": "International Indian School"
+            },
+            {
+                "City": "ADEK",
+                "school": "International Jubilee Private School"
+            },
+            {
+                "City": "ADEK",
+                "school": "International Private School"
+            },
+            {
+                "City": "ADEK",
+                "school": "International School Of Choueifat - Khalifa"
+            },
+            {
+                "City": "ADEK",
+                "school": "International School Of Choueifat - Mushrif"
+            },
+            {
+                "City": "ADEK",
+                "school": "International School Of Choueifat - Muwaiji"
+            },
+            {
+                "City": "ADEK",
+                "school": "Islamiya English School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Jern Yafoor School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Lebanon First School And Kg"
+            },
+            {
+                "City": "ADEK",
+                "school": "Liwa International School - Falaj Hazaa"
+            },
+            {
+                "City": "ADEK",
+                "school": "Liwa International School - Mushrif"
+            },
+            {
+                "City": "ADEK",
+                "school": "Liwa International School For Girls"
+            },
+            {
+                "City": "ADEK",
+                "school": "Madar International School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Mamoura British Academy"
+            },
+            {
+                "City": "ADEK",
+                "school": "Manor Hall International School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Maplewood Canadian International School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Maryam Bint Omran School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Mayoor Private School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Merryland International School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Mubarak Bin Mohammed School (Cycle 2)"
+            },
+            {
+                "City": "ADEK",
+                "school": "New Indian Model School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Nord Anglia International School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Oasis International School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Our Own English High School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Pakistani Islamic Private School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Philippine Emirates Private School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Private International English School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Raha International School - Gardens"
+            },
+            {
+                "City": "ADEK",
+                "school": "Raha International School - Khalifa"
+            },
+            {
+                "City": "ADEK",
+                "school": "Rawafed Private School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Reach British School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Repton School Abu Dhabi"
+            },
+            {
+                "City": "ADEK",
+                "school": "Rosary Private School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Rowad Al Dhafra Private School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Royal American School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Ryan International School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Sabis International School - Ruwais"
+            },
+            {
+                "City": "ADEK",
+                "school": "Sabis International School - Yas"
+            },
+            {
+                "City": "ADEK",
+                "school": "Saint Joseph Private School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Shaikh Khalifa Bin Zayed Bangladesh Islamia Private School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Sharjah American International School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Sheikh Khalifa Bin Zayed Arab Pakistani School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Shining Star International School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Summit International School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Sunrise English Private School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Sunrise International School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Tawam Private Model School"
+            },
+            {
+                "City": "ADEK",
+                "school": "The American International Ad"
+            },
+            {
+                "City": "ADEK",
+                "school": "The American International School"
+            },
+            {
+                "City": "ADEK",
+                "school": "The British International Ad"
+            },
+            {
+                "City": "ADEK",
+                "school": "The British International School"
+            },
+            {
+                "City": "ADEK",
+                "school": "The British School Al Khubairat"
+            },
+            {
+                "City": "ADEK",
+                "school": "The Cambridge High School"
+            },
+            {
+                "City": "ADEK",
+                "school": "The Gulf International Private Academy"
+            },
+            {
+                "City": "ADEK",
+                "school": "The Model Private"
+            },
+            {
+                "City": "ADEK",
+                "school": "The Philippine Global School"
+            },
+            {
+                "City": "ADEK",
+                "school": "The Philippine School"
+            },
+            {
+                "City": "ADEK",
+                "school": "The Sheikh Zayed Private Academy For Boys"
+            },
+            {
+                "City": "ADEK",
+                "school": "The Sheikh Zayed Private Academy For Girls"
+            },
+            {
+                "City": "ADEK",
+                "school": "United Private School - Yahar"
+            },
+            {
+                "City": "ADEK",
+                "school": "Universal Philippine School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Universal Private British"
+            },
+            {
+                "City": "ADEK",
+                "school": "Universal Private School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Virginia International Private School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Vision Private School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Wales International School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Yas Academy School"
+            },
+            {
+                "City": "ADEK",
+                "school": "Yasmina British Academy"
+            },
+            {
+                "City": "ADEK",
+                "school": "Zakher Private School"
+            },
+            {
+                "City": "KHDA",
+                "school": "Global Indian International School L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "Grammar School"
+            },
+            {
+                "City": "KHDA",
+                "school": "Greenfield International School"
+            },
+            {
+                "City": "KHDA",
+                "school": "Greenwood International School"
+            },
+            {
+                "City": "KHDA",
+                "school": "Gulf Indian High School"
+            },
+            {
+                "City": "KHDA",
+                "school": "Gulf Model School"
+            },
+            {
+                "City": "KHDA",
+                "school": "H.H.Shaikh Rashid Al Maktoum Pakistani School"
+            },
+            {
+                "City": "KHDA",
+                "school": "Hartland International School - FZ"
+            },
+            {
+                "City": "KHDA",
+                "school": "Himayah School For Education Boys - Diera (Abu Hail)"
+            },
+            {
+                "City": "KHDA",
+                "school": "Himayah School For Education Girls - Al Karama"
+            },
+            {
+                "City": "KHDA",
+                "school": "Horizon International School L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "Icademy Middle East Fz.Llc"
+            },
+            {
+                "City": "KHDA",
+                "school": "Ignite School L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "International School of Creative Science Nad Alshiba L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "Iranian Towheed Boys School"
+            },
+            {
+                "City": "KHDA",
+                "school": "Islamic School for Training & Education"
+            },
+            {
+                "City": "KHDA",
+                "school": "Jebel Ali School (Br of Taaleem Management (L L C))"
+            },
+            {
+                "City": "KHDA",
+                "school": "JSS International School L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "JSS Private School L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "Jumeira Baccalaureate School"
+            },
+            {
+                "City": "KHDA",
+                "school": "Jumeirah College"
+            },
+            {
+                "City": "KHDA",
+                "school": "Jumeirah English Speaking School (Br)"
+            },
+            {
+                "City": "KHDA",
+                "school": "Kent College L.L.C - FZ"
+            },
+            {
+                "City": "KHDA",
+                "school": "Kings School Al Barsha L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "Kings School Nad Al Sheba L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "M S B Private School"
+            },
+            {
+                "City": "KHDA",
+                "school": "New Academy School"
+            },
+            {
+                "City": "KHDA",
+                "school": "Newlands School"
+            },
+            {
+                "City": "KHDA",
+                "school": "Next Generation School L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "Nord Anglia International School L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "North American International School L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "North London Collegiate School Middle East L.L.C - FZ"
+            },
+            {
+                "City": "KHDA",
+                "school": "Our Own High School - Dubai Branch"
+            },
+            {
+                "City": "KHDA",
+                "school": "Oxford School"
+            },
+            {
+                "City": "KHDA",
+                "school": "Pakistan Educational Academy"
+            },
+            {
+                "City": "KHDA",
+                "school": "Pearl Wisdom School L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "Philadelphia Private School"
+            },
+            {
+                "City": "KHDA",
+                "school": "Primus Private School L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "Pristine Private School"
+            },
+            {
+                "City": "KHDA",
+                "school": "Queen International School"
+            },
+            {
+                "City": "KHDA",
+                "school": "Raffles International School L.L.C (Umm Suqeim South Br)"
+            },
+            {
+                "City": "KHDA",
+                "school": "Raffles World Academy"
+            },
+            {
+                "City": "KHDA",
+                "school": "Regent International Private School L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "Repton Al Barsha Fz-Llc"
+            },
+            {
+                "City": "KHDA",
+                "school": "Repton School"
+            },
+            {
+                "City": "KHDA",
+                "school": "Sabari Indian School L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "Safa British School"
+            },
+            {
+                "City": "KHDA",
+                "school": "Safa Community School"
+            },
+            {
+                "City": "KHDA",
+                "school": "SCHOOL OF MODERN SKILLS"
+            },
+            {
+                "City": "KHDA",
+                "school": "Sharjah American International Private School"
+            },
+            {
+                "City": "KHDA",
+                "school": "Sheikh Rashid Bin Saeed Islamic Institute"
+            },
+            {
+                "City": "KHDA",
+                "school": "South View School L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "Springdales School L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "ST MARY HIGH SCHOOL MUHAISNAH L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "ST. Mary Catholic High School - Dubai"
+            },
+            {
+                "City": "KHDA",
+                "school": "Star International School"
+            },
+            {
+                "City": "KHDA",
+                "school": "Star International School (Branch)"
+            },
+            {
+                "City": "KHDA",
+                "school": "Sunmarke School L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "Swiss International Scientific School FZ-LLC"
+            },
+            {
+                "City": "KHDA",
+                "school": "The Aquila School"
+            },
+            {
+                "City": "KHDA",
+                "school": "The Arbor School L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "The Central School"
+            },
+            {
+                "City": "KHDA",
+                "school": "The City School International Private"
+            },
+            {
+                "City": "KHDA",
+                "school": "The English College Dubai L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "The Indian Academy"
+            },
+            {
+                "City": "KHDA",
+                "school": "The Indian High School"
+            },
+            {
+                "City": "KHDA",
+                "school": "The Indian International School (Dso Branch)"
+            },
+            {
+                "City": "KHDA",
+                "school": "The International School of Choueifat"
+            },
+            {
+                "City": "KHDA",
+                "school": "The International School of Choueifat (Branch)"
+            },
+            {
+                "City": "KHDA",
+                "school": "The Millenium School"
+            },
+            {
+                "City": "KHDA",
+                "school": "The National Charity School for Boys"
+            },
+            {
+                "City": "KHDA",
+                "school": "The National Charity School For Girls"
+            },
+            {
+                "City": "KHDA",
+                "school": "The Philippine School"
+            },
+            {
+                "City": "KHDA",
+                "school": "The School of Research Science L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "The School of Research Science US High School L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "The Sheffield Private School L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "The Westminster School - DUBAI BRANCH"
+            },
+            {
+                "City": "KHDA",
+                "school": "The Winchester School - DUBAI BRANCH"
+            },
+            {
+                "City": "KHDA",
+                "school": "United International Private School L.L.C"
+            },
+            {
+                "City": "KHDA",
+                "school": "Universal American School - Branch"
+            },
+            {
+                "City": "KHDA",
+                "school": "Uptown International School (Br. of Taaleem Management LLC)"
+            },
+            {
+                "City": "KHDA",
+                "school": "Woodlem Park School L.L.C"
+            },
+            {
+                "City": "SPEA",
+                "school": "Gulf Asian English Schools LLC"
+            },
+            {
+                "City": "SPEA",
+                "school": "Ibn Seena English High School L.L.C."
+            },
+            {
+                "City": "SPEA",
+                "school": "India International School LLC"
+            },
+            {
+                "City": "SPEA",
+                "school": "Indian Excellent Pvt. School"
+            },
+            {
+                "City": "SPEA",
+                "school": "International School of Creative Science Pvt"
+            },
+            {
+                "City": "SPEA",
+                "school": "Leaders Private School"
+            },
+            {
+                "City": "SPEA",
+                "school": "Manarat Al Sharjah Private School. LLC"
+            },
+            {
+                "City": "SPEA",
+                "school": "Manthena American School L.L.C"
+            },
+            {
+                "City": "SPEA",
+                "school": "Masar Private School L.L.C"
+            },
+            {
+                "City": "SPEA",
+                "school": "Nibras Al Iman Pvt. School LLC"
+            },
+            {
+                "City": "SPEA",
+                "school": "Our Own English High School"
+            },
+            {
+                "City": "SPEA",
+                "school": "Pace British School L.L.C"
+            },
+            {
+                "City": "SPEA",
+                "school": "Pace International School LLC"
+            },
+            {
+                "City": "SPEA",
+                "school": "Pakistan Islamia Higher Secondary School"
+            },
+            {
+                "City": "SPEA",
+                "school": "Pamir Private School L.L.C"
+            },
+            {
+                "City": "SPEA",
+                "school": "Private School of Scientific Innovation"
+            },
+            {
+                "City": "SPEA",
+                "school": "Progressive Eng. School LLC"
+            },
+            {
+                "City": "SPEA",
+                "school": "Providence English Private School"
+            },
+            {
+                "City": "SPEA",
+                "school": "Radiant Indian School for Girls & Boys"
+            },
+            {
+                "City": "SPEA",
+                "school": "Rosary private School L.L.C."
+            },
+            {
+                "City": "SPEA",
+                "school": "Ryan Intl. Priv. School"
+            },
+            {
+                "City": "SPEA",
+                "school": "Sabis International Private School LLC"
+            },
+            {
+                "City": "SPEA",
+                "school": "salman al farsi school"
+            },
+            {
+                "City": "SPEA",
+                "school": "Sama American Private School"
+            },
+            {
+                "City": "SPEA",
+                "school": "Scholars Int. Academy Pvt. School. LLC"
+            },
+            {
+                "City": "SPEA",
+                "school": "Sharjah American Int. Pvt. School"
+            },
+            {
+                "City": "SPEA",
+                "school": "Sharjah English School"
+            },
+            {
+                "City": "SPEA",
+                "school": "Sharjah Indian Private School"
+            },
+            {
+                "City": "SPEA",
+                "school": "Sharjah Indian School"
+            },
+            {
+                "City": "SPEA",
+                "school": "Sharjah Public School & Childrens Pabilion"
+            },
+            {
+                "City": "SPEA",
+                "school": "Shj. British Int .Pvt. School"
+            },
+            {
+                "City": "SPEA",
+                "school": "Shj. British Int .Pvt. School (American)"
+            },
+            {
+                "City": "SPEA",
+                "school": "SHJ. INT. PVT. SCHOOL (British)"
+            },
+            {
+                "City": "SPEA",
+                "school": "SHJ. INT. PVT. SCHOOL (MoE)"
+            },
+            {
+                "City": "SPEA",
+                "school": "Spring dale Indian School LLC"
+            },
+            {
+                "City": "SPEA",
+                "school": "Sunaa Al ghad School L.L.C"
+            },
+            {
+                "City": "SPEA",
+                "school": "Taryam American Private School"
+            },
+            {
+                "City": "SPEA",
+                "school": "The Modern American Int. Pvt. School L.L.C"
+            },
+            {
+                "City": "SPEA",
+                "school": "The New Filipino Pvt School LLC"
+            },
+            {
+                "City": "SPEA",
+                "school": "Victoria English Pvt. School LLC"
+            },
+            {
+                "City": "SPEA",
+                "school": "Victoria Int. shj . School"
+            },
+            {
+                "City": "SPEA",
+                "school": "Wes green Int. Pvt. School. LLC"
+            },
+            {
+                "City": "Fujairah",
+                "school": "St Mary's Catholic High School"
+            },
+            {
+                "City": "Fujairah",
+                "school": "Royal Private English school"
+            },
+            {
+                "City": "Fujairah",
+                "school": "Eminence Private School"
+            },
+            {
+                "City": "Fujairah",
+                "school": "Modern Indian School Al Dibba"
+            },
+            {
+                "City": "Fujairah",
+                "school": "Indian Private School"
+            },
+            {
+                "City": "Ras Al Khaimah",
+                "school": "Bangladesh English Private school"
+            },
+            {
+                "City": "Ras Al Khaimah",
+                "school": "Indian Public High School"
+            },
+            {
+                "City": "Ras Al Khaimah",
+                "school": "The Ideal English School"
+            },
+            {
+                "City": "Ras Al Khaimah",
+                "school": "Scholars Indian School"
+            },
+            {
+                "City": "Ras Al Khaimah",
+                "school": "Delhi Private School"
+            },
+            {
+                "City": "Ras Al Khaimah",
+                "school": "New Indian School"
+            },
+            {
+                "City": "Ras Al Khaimah",
+                "school": "Indian School"
+            },
+            {
+                "City": "Ras Al Khaimah",
+                "school": "Pakistan Higher Secondary School"
+            },
+            {
+                "City": "Ras Al Khaimah",
+                "school": "Alpha Private School"
+            },
+            {
+                "City": "Umm Al-Quwain",
+                "school": "Wise Indian Private school"
+            },
+            {
+                "City": "Umm Al-Quwain",
+                "school": "The English Private School"
+            },
+            {
+                "City": "Umm Al-Quwain",
+                "school": "The New Indian School"
+            }
+        ]
+    },
+    {
+        "country": "BH",
+        "schools": [
+            {
+                "City": "Manama",
+                "school": "Bright Beginnings Day Care & Child Development Center"
+            },
+            {
+                "City": "Manama",
+                "school": "Arabian Pearl Gulf School"
+            },
+            {
+                "City": "Manama",
+                "school": "Talent International & The Infant School, Manama"
+            },
+            {
+                "City": "Manama",
+                "school": "Ajyaal Montessori Preschool"
+            },
+            {
+                "City": "Manama",
+                "school": "Al Noor International School"
+            },
+            {
+                "City": "Manama",
+                "school": "Abdul Rahman Kanoo International School, Manama"
+            },
+            {
+                "City": "Manama",
+                "school": "Al Fateh English Pre-School"
+            },
+            {
+                "City": "Manama",
+                "school": "The Indian School Bahrain, Isa Town Campus"
+            },
+            {
+                "City": "Manama",
+                "school": "Shaikha Hessa Girls' School"
+            },
+            {
+                "City": "Manama",
+                "school": "Budaiya Pre-School"
+            },
+            {
+                "City": "Manama",
+                "school": "Al Mahd Day Boarding School, Saar Campus"
+            },
+            {
+                "City": "Manama",
+                "school": "Al Rawabi Private School"
+            },
+            {
+                "City": "Manama",
+                "school": "AMA International School - Bahrain"
+            },
+            {
+                "City": "Manama",
+                "school": "RIA School - Kids Castle Nursery"
+            },
+            {
+                "City": "Manama",
+                "school": "Pakistan School"
+            },
+            {
+                "City": "Manama",
+                "school": "Quality Education School"
+            },
+            {
+                "City": "Manama",
+                "school": "Sacred Heart School"
+            },
+            {
+                "City": "Manama",
+                "school": "The International School of Choueifat, Manama"
+            },
+            {
+                "City": "Manama",
+                "school": "Nadeen School"
+            },
+            {
+                "City": "Manama",
+                "school": "Bahrain School"
+            },
+            {
+                "City": "Manama",
+                "school": "Al Iman School"
+            },
+            {
+                "City": "Manama",
+                "school": "Modern Knowledge School"
+            },
+            {
+                "City": "Manama",
+                "school": "Bahrain Bayan School"
+            },
+            {
+                "City": "Manama",
+                "school": "Ibn Khuldoon National School"
+            },
+            {
+                "City": "Manama",
+                "school": "St Christopher's School, Bahrain"
+            },
+            {
+                "City": "Manama",
+                "school": "The British School of Bahrain"
+            },
+            {
+                "City": "Manama",
+                "school": "Al Hekma International School"
+            },
+            {
+                "City": "Manama",
+                "school": "Naseem International School"
+            },
+            {
+                "City": "Manama",
+                "school": "Riffa Views International School"
+            },
+            {
+                "City": "Manama",
+                "school": "The Asian School"
+            },
+            {
+                "City": "Manama",
+                "school": "New Millennium School DPS Bahrain"
+            },
+            {
+                "City": "Manama",
+                "school": "Philippine School, Bahrain"
+            },
+            {
+                "City": "Manama",
+                "school": "The Children's Academy"
+            },
+            {
+                "City": "Manama",
+                "school": "The British Preparatory School"
+            },
+            {
+                "City": "Manama",
+                "school": "Little Gems Pre-School"
+            },
+            {
+                "City": "Manama",
+                "school": "The Learning Tree"
+            },
+            {
+                "City": "Manama",
+                "school": "Pakistan Urdu School"
+            },
+            {
+                "City": "Manama",
+                "school": "Palms Primary School, Riffa"
+            },
+            {
+                "City": "Manama",
+                "school": "Talent International & The Infant School, Riffa"
+            },
+            {
+                "City": "Manama",
+                "school": "International School, Riffa"
+            },
+            {
+                "City": "Manama",
+                "school": "The New Horizon School"
+            },
+            {
+                "City": "Manama",
+                "school": "Al-Wisam International School"
+            },
+            {
+                "City": "Manama",
+                "school": "Bahrain Indian School"
+            },
+            {
+                "City": "Manama",
+                "school": "Noor Al Diyar Private School"
+            },
+            {
+                "City": "Manama",
+                "school": "Kidz World Kindergarten"
+            },
+            {
+                "City": "Manama",
+                "school": "Hawar International School, Bahrain"
+            },
+            {
+                "City": "Manama",
+                "school": "Creativity Private School"
+            },
+            {
+                "City": "Manama",
+                "school": "Little Pearls Nursery - Bahrain"
+            },
+            {
+                "City": "Manama",
+                "school": "Pakistan School, Manama Branch"
+            },
+            {
+                "City": "Manama",
+                "school": "Capital School Bahrain"
+            },
+            {
+                "City": "Manama",
+                "school": "Al Raja School"
+            },
+            {
+                "City": "Manama",
+                "school": "Ahlia School, Bahrain"
+            },
+            {
+                "City": "Manama",
+                "school": "American International School of Bahrain"
+            },
+            {
+                "City": "Manama",
+                "school": "Evolution Childcare, Adliya"
+            },
+            {
+                "City": "Manama",
+                "school": "Beacon Private School"
+            },
+            {
+                "City": "Manama",
+                "school": "Bangladesh School Bahrain"
+            },
+            {
+                "City": "Manama",
+                "school": "Multinational School Bahrain"
+            },
+            {
+                "City": "Manama",
+                "school": "New Generation International School"
+            },
+            {
+                "City": "Manama",
+                "school": "Al Mahd Day Boarding School, Samaheej Campus"
+            },
+            {
+                "City": "Manama",
+                "school": "Al Mahd Day Boarding School, Riffa Campus"
+            },
+            {
+                "City": "Manama",
+                "school": "The Indian School Bahrain, Riffa Campus"
+            }
+        ]
+    },
+    {
+        "country": "QA",
+        "schools": [
+            {
+                "City": "Doha",
+                "school": "Bhavans Public School"
+            },
+            {
+                "City": "Doha",
+                "school": "Birla Public School"
+            },
+            {
+                "City": "Doha",
+                "school": "Brilliant Indian International School"
+            },
+            {
+                "City": "Doha",
+                "school": "Doha Modern Indian School"
+            },
+            {
+                "City": "Doha",
+                "school": "DPS Modern Indian School"
+            },
+            {
+                "City": "Doha",
+                "school": "DPS Monarch International School"
+            },
+            {
+                "City": "Doha",
+                "school": "Galileo International School"
+            },
+            {
+                "City": "Doha",
+                "school": "Greenwood International School"
+            },
+            {
+                "City": "Doha",
+                "school": "Ideal Indian School"
+            },
+            {
+                "City": "Doha",
+                "school": "Loyola International School"
+            },
+            {
+                "City": "Doha",
+                "school": "MES Indian School"
+            },
+            {
+                "City": "Doha",
+                "school": "Nobel International School"
+            },
+            {
+                "City": "Doha",
+                "school": "Olive International School"
+            },
+            {
+                "City": "Doha",
+                "school": "Podar Pearl School"
+            },
+            {
+                "City": "Doha",
+                "school": "Rajagiri Public School"
+            },
+            {
+                "City": "Doha",
+                "school": "Shantiniketan Indian School"
+            },
+            {
+                "City": "Doha",
+                "school": "Scholars International School"
+            },
+            {
+                "City": "Doha",
+                "school": "Springfield Primary School"
+            },
+            {
+                "City": "Doha",
+                "school": "Al Khor International School"
+            },
+            {
+                "City": "Doha",
+                "school": "Belgravia High School Doha"
+            },
+            {
+                "City": "Doha",
+                "school": "Sherborne Qatar - Senior"
+            },
+            {
+                "City": "Doha",
+                "school": "Sherborne Qatar - Girls"
+            },
+            {
+                "City": "Doha",
+                "school": "Compass International School - Gharaffa Campus"
+            },
+            {
+                "City": "Doha",
+                "school": "Compass International School - Themaid Campus"
+            },
+            {
+                "City": "Doha",
+                "school": "Compass International School -Madinat Khalifa Campus"
+            },
+            {
+                "City": "Doha",
+                "school": "Spectra Global School"
+            },
+            {
+                "City": "Doha",
+                "school": "Noor Al Khaleej International School"
+            },
+            {
+                "City": "Doha",
+                "school": "Al Arqam Academy"
+            },
+            {
+                "City": "Doha",
+                "school": "GEMS Wellington School"
+            },
+            {
+                "City": "Doha",
+                "school": "German International School Doha"
+            },
+            {
+                "City": "Doha",
+                "school": "Swiss International School Qatar"
+            },
+            {
+                "City": "Doha",
+                "school": "American School of Doha"
+            },
+            {
+                "City": "Doha",
+                "school": "Middle East International School"
+            },
+            {
+                "City": "Doha",
+                "school": "International School of London, Qatar"
+            },
+            {
+                "City": "Doha",
+                "school": "Michael E. DeBakey High School Qatar"
+            },
+            {
+                "City": "Doha",
+                "school": "The Royal Grammar School Guildford Qatar"
+            },
+            {
+                "City": "Doha",
+                "school": "Cardiff International school"
+            }
+        ]
+    },
+    {
+        "country": "SA",
+        "schools": [
+            {
+                "City": "Riyadh",
+                "school": "Abdul Aziz International Schools"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Abdul Rahman Fakieh Modern School"
+            },
+            {
+                "City": "Khamis Mushayt",
+                "school": "Abha International School"
+            },
+            {
+                "City": "Abqaiq",
+                "school": "Abqaiq School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Academic City Schools - International Program (American Diploma)"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Advanced Generations School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Ajool International School Jeddah"
+            },
+            {
+                "City": "Makkah",
+                "school": "Ajyal Alwafaa Schools - International Division"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al Afaq International School (AIS)"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Al Afaq School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Al Alia International Indian School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Al Amjad International Schools"
+            },
+            {
+                "City": "Al Khobar",
+                "school": "Al Andalus International School"
+            },
+            {
+                "City": "Medina",
+                "school": "Al Aqeeq National School Foreign Section - Boys"
+            },
+            {
+                "City": "Medina",
+                "school": "Al Aqeeq National School Foreign Section - Girls"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al Aqsa Private School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al Awael Private School"
+            },
+            {
+                "City": "Dammam",
+                "school": "Al Bassam International Schools"
+            },
+            {
+                "City": "Makkah",
+                "school": "Al Batool Private School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al Corniche International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Al Danah International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al Dura (Gems) International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al Ekhaa School for Girls: International Section"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al Etehaad International School"
+            },
+            {
+                "City": "Al Khobar",
+                "school": "Al Faisaliah Islamic School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al Falah International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Al Faris International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al Ferdous Model School"
+            },
+            {
+                "City": "Makkah",
+                "school": "Al Forquan Private School"
+            },
+            {
+                "City": "Dammam",
+                "school": "Al Hammad Academy"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al Hamraa Girls School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al Hayat International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Al Huda International School, Riyadh"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al Ibda'a Private School for Girls"
+            },
+            {
+                "City": "Yanbu",
+                "school": "Al Isra International School"
+            },
+            {
+                "City": "Al Khobar",
+                "school": "Al Jazeera International School Dammam"
+            },
+            {
+                "City": "Al Madinah",
+                "school": "Al Khandaq International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al Kon Al Mutawara International School"
+            },
+            {
+                "City": "Dhahran",
+                "school": "Al Majd International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Al Manhal and Al Haramain School, American Division"
+            },
+            {
+                "City": "Ha'il",
+                "school": "Al Masarat International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al Moktashef International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al Mowhiba International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al Nahda Advanced School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Al Noor International School Riyadh"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al Noor Private School - Jeddah"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al Omam International School Jeddah"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Al Oruba International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Al Raed International School"
+            },
+            {
+                "City": "Al-Ahsa",
+                "school": "Al Reeyada International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Al Rissalah International School"
+            },
+            {
+                "City": "Dammam",
+                "school": "Al Safi International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al Sanabil Al Muthmira International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Al Taj International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Al Tarbiyah Al Namouthajiyah Schools"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al Waha International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Al Yasmin International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al-Afkar International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Al-Alson International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al-Andalus Private School"
+            },
+            {
+                "City": "Hofuf",
+                "school": "Al-Anjal Private School - Hofuf"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al-Anjal Private School - Jeddah"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Albayan Model School for Girls"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al-Ekhaa School for Boys"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Al-Forsan International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Alfurat Model Schools"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al-Hejaz International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al-Hukamaa International School"
+            },
+            {
+                "City": "Al Khobar",
+                "school": "Al-Hussan International School (Grammar)"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Al-Hussan International School (Riyadh)"
+            },
+            {
+                "City": "Yanbu",
+                "school": "Al-Hussan International School (Yanbu)"
+            },
+            {
+                "City": "Al Khobar",
+                "school": "Al-Hussan International School boys (Khobar)"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Al-Iqbal International School"
+            },
+            {
+                "City": "Dammam",
+                "school": "Al-Khozama International School"
+            },
+            {
+                "City": "Al-Ahsa",
+                "school": "Alkifah Private School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al-Maqased International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Al-Rowad International School"
+            },
+            {
+                "City": "Taif",
+                "school": "Al-Taif International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Altarbia Al-Islamia School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Al-Wadi International School"
+            },
+            {
+                "City": "Buraydah",
+                "school": "Al-wisam International Schools"
+            },
+            {
+                "City": "Riyadh",
+                "school": "American International School, Riyadh"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Arab International Schools, Saudi Arabia"
+            },
+            {
+                "City": "Khamis Mushayt",
+                "school": "Aseer International School"
+            },
+            {
+                "City": "Al Khobar",
+                "school": "Asia International School"
+            },
+            {
+                "City": "Khamis Mushayt",
+                "school": "Asir Preparatory School"
+            },
+            {
+                "City": "Al Khobar",
+                "school": "Aspire International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Bader International School - Jeddah"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Bangladesh International School (English Section) , Jeddah"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Bangladesh International School (English Section), Riyadh"
+            },
+            {
+                "City": "Dammam",
+                "school": "Bangladesh International School, Dammam"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Banoo Iqra International School"
+            },
+            {
+                "City": "Dammam",
+                "school": "Baraem Rowad Alkhaleej International Kindergarten"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Baraem Rowad Alkhaleej International School, Riyadh Al-Sahafa"
+            },
+            {
+                "City": "Al Khobar",
+                "school": "Bayan Gardens School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Blossoms International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Bright Life International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Bright minds school"
+            },
+            {
+                "City": "Riyadh",
+                "school": "British International School, Riyadh"
+            },
+            {
+                "City": "Riyadh",
+                "school": "British International School, Salwa Section"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Cedar International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Children's Garden School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Coral International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Creativity International School, Al Wurud Branch"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Creativity International School, Irqah Branch"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Dar Al Bara'ah National School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Dar Al Fikr Schools"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Dar Al Uloom Schools"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Dar Al-Tarbia Al-Hadetha School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Dar Assalam School for Boys"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Dar Assalam School for Girls"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Dar Jana International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Daratassalam International Delhi Public School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Dauha Al Uloom International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Dawhat Al-Jazeerah School"
+            },
+            {
+                "City": "Dhahran",
+                "school": "Dhahran Ahliyya Schools (Boys section)"
+            },
+            {
+                "City": "Dhahran",
+                "school": "Dhahran Ahliyya Schools (Girls section)"
+            },
+            {
+                "City": "Dhahran",
+                "school": "Dhahran British Grammar School"
+            },
+            {
+                "City": "Al Khobar",
+                "school": "Dhahran Buds International School"
+            },
+            {
+                "City": "Dhahran",
+                "school": "Dhahran Elementary - Middle School (DEMS)"
+            },
+            {
+                "City": "Dhahran",
+                "school": "Dhahran High School"
+            },
+            {
+                "City": "Dhahran",
+                "school": "Dhahran Hills School, Dhahran"
+            },
+            {
+                "City": "Dhahran",
+                "school": "Dhahran Middle School"
+            },
+            {
+                "City": "Al Khobar",
+                "school": "Dunes International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Durat Al Sharq International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Education Gate International Schools"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Education International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Edugates International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Elite International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Fawaq International Science School of the Philippines"
+            },
+            {
+                "City": "Jeddah",
+                "school": "First Step School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Future Generation Philippine International School"
+            },
+            {
+                "City": "Abha",
+                "school": "Future Vanguard International School, Abha"
+            },
+            {
+                "City": "Khamis Mushayt",
+                "school": "Future Vanguard International School, Khamis"
+            },
+            {
+                "City": "Khamis Mushayt",
+                "school": "Future Vanguard International School, Khamis Mushait"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Future Window International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Geniuses of Knowledge International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Global International School (GIS)"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Green Hills International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Green Peaks International School"
+            },
+            {
+                "City": "Al Khobar",
+                "school": "Gulf International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Hala International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Horizon International School, Riyadh"
+            },
+            {
+                "City": "Jeddah",
+                "school": "House of Knowledge School for boys"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Ibn Khaldun International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Imperial International School"
+            },
+            {
+                "City": "Buraidah",
+                "school": "Indian International School Buraidah"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Innovative Times International School"
+            },
+            {
+                "City": "Dammam",
+                "school": "International Future School"
+            },
+            {
+                "City": "Tabuk",
+                "school": "International Indian School Tabuk"
+            },
+            {
+                "City": "Al Jubail",
+                "school": "International Indian School, Al Jubail"
+            },
+            {
+                "City": "Al Khobar",
+                "school": "International Indian School, Dammam"
+            },
+            {
+                "City": "Jeddah",
+                "school": "International Indian School, Jeddah"
+            },
+            {
+                "City": "Riyadh",
+                "school": "International Indian School, Riyadh"
+            },
+            {
+                "City": "Taif",
+                "school": "International Indian School, Taif"
+            },
+            {
+                "City": "Al Khobar",
+                "school": "International Philippine School in Al Khobar"
+            },
+            {
+                "City": "Jeddah",
+                "school": "International Philippine School in Jeddah"
+            },
+            {
+                "City": "Riyadh",
+                "school": "International Philippine School in Riyadh"
+            },
+            {
+                "City": "Al Khobar",
+                "school": "International Programs School in Al-Khobar (IPS)"
+            },
+            {
+                "City": "Al Madinah",
+                "school": "International School in the Holy City of Madinah (name to be confirmed)"
+            },
+            {
+                "City": "Dammam",
+                "school": "ISG - Dammam"
+            },
+            {
+                "City": "Jubail",
+                "school": "ISG - Jubail"
+            },
+            {
+                "City": "Dhahran",
+                "school": "ISG - Sara Village School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Jawahir Al-Riyadh International School & College"
+            },
+            {
+                "City": "Al-Ahsa",
+                "school": "Jawatha School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Jazeerat Al Uloom Schools For Girls In Jeddah"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Jeddah Grammar International School (JGIS)"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Jeddah International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Jeddah Knowledge International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Jeddah Preparatory and Grammar School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Jeddah Private International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Jeddah Private School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Jeel Al-Nada International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Jesser Al Taleem International School - Girls' Section, Saudi Arabia"
+            },
+            {
+                "City": "Jubail",
+                "school": "Jubail International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Khaled International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Kids Campus School"
+            },
+            {
+                "City": "Al Madinah",
+                "school": "King Abdulaziz International School of Madina"
+            },
+            {
+                "City": "Riyadh",
+                "school": "King Faisal Pre-School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "King Faisal School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Kingdom Schools"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Learning Oasis International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Les Ecoles Internationales Al-Kawthar"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Madinat Al-Oloum International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Mahatma International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Majestic School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Manarat Al Riyadh International School"
+            },
+            {
+                "City": "Al Khobar",
+                "school": "Manarat Al Sharkia Schools"
+            },
+            {
+                "City": "Al Hasa",
+                "school": "Manarat Al-Ahsa International School, Saudi Arabia"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Manarat Jeddah Schools for Boys and Girls"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Masarrat International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Middle East International School, Riyadh"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Millennium Star International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "MiSK Schools"
+            },
+            {
+                "City": "Riyadh",
+                "school": "MLS International"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Modern Global International Schools"
+            },
+            {
+                "City": "Al-Ahsa",
+                "school": "Modern International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Modern Middle East International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "My Little House School for girls"
+            },
+            {
+                "City": "Jeddah",
+                "school": "My Little Kingdom School"
+            },
+            {
+                "City": "Al-Ahsa",
+                "school": "Nada International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Nahda Academy"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Najd National School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "New Al-Wurood International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "New Middle East International School"
+            },
+            {
+                "City": "Al Khobar",
+                "school": "New World International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Nobles International School (NIS)"
+            },
+            {
+                "City": "Buraidah",
+                "school": "Noran International School, Buraidah"
+            },
+            {
+                "City": "King Khalid Military City",
+                "school": "Northern Area Armed Forces Hospital School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Nour Al-Maaref International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Novel International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Nun Academy"
+            },
+            {
+                "City": "Al Khobar",
+                "school": "Orbit International School - Al Khobar"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Pakistan International School (English Section) Jeddah"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Pakistan International School (English Section) Riyadh"
+            },
+            {
+                "City": "Taif",
+                "school": "Pakistan International School, Taif"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Palm Crest International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Philippine Sunrise International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Primary Creative International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Qimam Al-Hayat International Schools"
+            },
+            {
+                "City": "Al Madinah",
+                "school": "Radhwa International School"
+            },
+            {
+                "City": "Dammam",
+                "school": "Rand International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Riyadh International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Riyadh Najed Schools"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Riyadh Schools for Boys and Girls"
+            },
+            {
+                "City": "Dammam",
+                "school": "Rowad Al Khaleej International School, Dammam"
+            },
+            {
+                "City": "Dammam",
+                "school": "Rowad Al Khaleej International School, Dammam Hamra International"
+            },
+            {
+                "City": "Dammam",
+                "school": "Rowad Al Khaleej International School, Dammam Hamra Private Girls"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Rowad Al Khaleej International School, Jeddah Abhor"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Rowad Al Khaleej International School, Riyadh Mogharazat"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Rowad Al Khaleej International School, Riyadh Qurtuba"
+            },
+            {
+                "City": "Al Khobar",
+                "school": "SAAD National School for Boys"
+            },
+            {
+                "City": "Al Khobar",
+                "school": "SAAD National School for Girls"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Sands International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Saud International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Saudi Arabian International School, Riyadh (Multinational Section)"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Saudi Private School - American Division"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Second Philippine International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Sena'at Al-Ajiaal International School"
+            },
+            {
+                "City": "Taif",
+                "school": "Shorouq Al Mamlakah International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Sparkys Academy"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Sri Lankan International School, Jeddah"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Sri Lankan International School, Riyadh"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Sunlight International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Sunshine School"
+            },
+            {
+                "City": "Tabuk",
+                "school": "Tabuk Primary School"
+            },
+            {
+                "City": "Taif",
+                "school": "Taif Primary School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Talal International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Thamer International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "The Abdulaziz International Schools  ̶  Al Wadi (AIS-Al Wadi)"
+            },
+            {
+                "City": "Riyadh",
+                "school": "The Advanced Learning School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "The American International School of Jeddah"
+            },
+            {
+                "City": "Al Khobar",
+                "school": "The British International School of Al Khobar"
+            },
+            {
+                "City": "Jeddah",
+                "school": "The British International School of Jeddah"
+            },
+            {
+                "City": "Jeddah",
+                "school": "The City School International, Jeddah"
+            },
+            {
+                "City": "Tabuk",
+                "school": "The International School of Prince Salman NWAFH Tabuk"
+            },
+            {
+                "City": "Jeddah",
+                "school": "The KAUST Schools"
+            },
+            {
+                "City": "Riyadh",
+                "school": "The United India International School, Riyadh (UIISR)"
+            },
+            {
+                "City": "King Abdullah Economic City",
+                "school": "The World Academy"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Time to Learn"
+            },
+            {
+                "City": "Udhailiyah",
+                "school": "Udhailiyah School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "United International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Victoria International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Waad Academy"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Wahat Al Elm School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Wisdom International School"
+            },
+            {
+                "City": "Riyadh",
+                "school": "Yara International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Yusr International School"
+            },
+            {
+                "City": "Jeddah",
+                "school": "Zahrat Al-Sahraa International School"
+            }
+        ]
+    },
+    {
+        "country": "KW",
+        "schools": [
+            {
+                "City": "Kuwait City",
+                "school": "International School of Pakistan"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "The English School"
+            },
+            {
+                "City": "Fahaheel",
+                "school": "Gulf Indian School"
+            },
+            {
+                "City": "Hawalli",
+                "school": "The American Creativity Academy"
+            },
+            {
+                "City": "Hawalli",
+                "school": "Indian Public School"
+            },
+            {
+                "City": "Hawalli",
+                "school": "Al Ru'ya Bilingual School"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Ideal Education School"
+            },
+            {
+                "City": "Fahaheel",
+                "school": "Cambridge English School (Mangaf)"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "The Gulf British Academy"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "The Lighthouse Academy"
+            },
+            {
+                "City": "Hawalli",
+                "school": "Cambridge English School (Hawally)"
+            },
+            {
+                "City": "Fintas",
+                "school": "Happy Chappies Nursery, Fintas"
+            },
+            {
+                "City": "Al Ahmadi",
+                "school": "Fahaheel National Indian School"
+            },
+            {
+                "City": "Al Jahra",
+                "school": "Kuwait Bilingual School"
+            },
+            {
+                "City": "Hawalli",
+                "school": "Universal Civilizations Academy"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Al Amal Indian School, Salmiya"
+            },
+            {
+                "City": "Jabriya",
+                "school": "Jabriya Indian School"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Indian Central School"
+            },
+            {
+                "City": "Fahaheel",
+                "school": "Gulf Pakistan English School & College"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Kuwait International English School"
+            },
+            {
+                "City": "Hawalli",
+                "school": "The American International School, Kuwait"
+            },
+            {
+                "City": "Hawalli",
+                "school": "Universal American School"
+            },
+            {
+                "City": "Fahaheel",
+                "school": "The English School, Fahaheel"
+            },
+            {
+                "City": "Hawalli",
+                "school": "Kuwait National English School"
+            },
+            {
+                "City": "Hawalli",
+                "school": "Al-Bayan Bilingual School"
+            },
+            {
+                "City": "Hawalli",
+                "school": "New English School"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Kuwait English School"
+            },
+            {
+                "City": "Salwa",
+                "school": "The British School of Kuwait"
+            },
+            {
+                "City": "Salwa",
+                "school": "American School of Kuwait"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "The Oxford Academy"
+            },
+            {
+                "City": "Hawalli",
+                "school": "The English Academy"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Carmel School"
+            },
+            {
+                "City": "Salwa",
+                "school": "English School for Girls"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "International Academy of Kuwait"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Dasman Bilingual School"
+            },
+            {
+                "City": "Hawalli",
+                "school": "The American Academy for Girls"
+            },
+            {
+                "City": "Hawalli",
+                "school": "A'Takamul International School"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Al-Bayan International School"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Khalifa School"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Gulf English School"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Indian Community School (Junior Branch Bldg No 2)"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Indian Community School (Senior Branch Bldg No 1)"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "The New Kuwait Philippine International School"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Pakistan School and College"
+            },
+            {
+                "City": "Hawalli",
+                "school": "United Indian School"
+            },
+            {
+                "City": "Adan",
+                "school": "Cascade British Nursery School"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "The American Baccalaureate School"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Indian Educational School, Kuwait"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Al-Ghanim Bilingual School"
+            },
+            {
+                "City": "Fahaheel",
+                "school": "Future Bilingual School"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Rawd Al-Saleheen Bilingual School"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Little Land Nursery and Montessori Centre, Litteland 1"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Manarat School"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Al Rashid Indian School"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Indian English Academy School"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Canadian Bilingual School"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Indian Community School (Khaitan Branch Bldg No 3)"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Indian Community School (Amman Branch Bldg No 4)"
+            },
+            {
+                "City": "Hawalli",
+                "school": "New Pakistan International School"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Hayat Bilingual Universal School"
+            },
+            {
+                "City": "Al Jahra",
+                "school": "Jahra Pakistani School"
+            },
+            {
+                "City": "Jleeb Al Shuyoukh",
+                "school": "Iqra'a Bilingual School"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Kuwait American School"
+            },
+            {
+                "City": "Shuwaikh",
+                "school": "AJIAL Bilingual School"
+            },
+            {
+                "City": "Mangaf",
+                "school": "Jack & Jill Pre-School"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "American United School of Kuwait"
+            },
+            {
+                "City": "Fahaheel",
+                "school": "International British School"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Northwest Bilingual School"
+            },
+            {
+                "City": "Salwa",
+                "school": "Danah Universal School of Kuwait"
+            },
+            {
+                "City": "Mangaf",
+                "school": "India International School, Kuwait"
+            },
+            {
+                "City": "Jleeb Al Shuyoukh",
+                "school": "Bhavans Smart Indian School"
+            },
+            {
+                "City": "Mahboula",
+                "school": "Global Bilingual Academy"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Royal Britannia Kindergarten (RBK)"
+            },
+            {
+                "City": "Kuwait City",
+                "school": "Nottingham British School"
+            },
+            {
+                "City": "Mahboula",
+                "school": "Al Resala Bilingual School"
+            },
+            {
+                "City": "Al Ahmadi",
+                "school": "Pakistan Academy School"
+            },
+            {
+                "City": "Salmiya",
+                "school": "Salmiya India Model School"
+            }
+        ]
+    },
+    {
+        "country": "OM",
+        "schools": [
+            {
+                "City": "Muscat",
+                "school": "Our Planet International School"
+            },
+            {
+                "City": "Muscat",
+                "school": "Apple Green private School"
+            },
+            {
+                "City": "Muscat",
+                "school": "Al Sahwa School"
+            },
+            {
+                "City": "Muscat",
+                "school": "Oman Private School"
+            },
+            {
+                "City": "Muscat",
+                "school": "Alruwad International School"
+            },
+            {
+                "City": "Muscat",
+                "school": "Indian school Al-Ghubra International"
+            },
+            {
+                "City": "Muscat",
+                "school": "ABA Oman International School"
+            },
+            {
+                "City": "Muscat",
+                "school": "MySchool Oman"
+            },
+            {
+                "City": "Muscat",
+                "school": "The International School of Choueifat"
+            },
+            {
+                "City": "Muscat",
+                "school": "The Sultan's School"
+            },
+            {
+                "City": "Muscat",
+                "school": "Al Batinah International School"
+            },
+            {
+                "City": "Muscat",
+                "school": "THE AMERICAN INTERNATIONAL SCHOOL OF MUSCAT"
+            },
+            {
+                "City": "Muscat",
+                "school": "Al Shomoukh International School"
+            },
+            {
+                "City": "Muscat",
+                "school": "A'Soud Global School"
+            },
+            {
+                "City": "Muscat",
+                "school": "AL-IBDAA INTERNATIONAL SCHOOL - MAWALLEH"
+            },
+            {
+                "City": "Muscat",
+                "school": "AL-IBDAA INTERNATIONAL SCHOOL"
+            },
+            {
+                "City": "Muscat",
+                "school": "Knowledge Gate International School Muscat"
+            },
+            {
+                "City": "Muscat",
+                "school": "Salalah International School"
+            },
+            {
+                "City": "Muscat",
+                "school": "ISWK International School"
+            },
+            {
+                "City": "Muscat",
+                "school": "Gulf International School"
+            },
+            {
+                "City": "Muscat",
+                "school": "MODERN INTERNATIONAL SCHOOL"
+            },
+            {
+                "City": "Muscat",
+                "school": "ABQ Seeb International School"
+            },
+            {
+                "City": "Muscat",
+                "school": "Azzan Bin Qais International School"
+            },
+            {
+                "City": "Muscat",
+                "school": "Sohar International School"
+            },
+            {
+                "City": "Muscat",
+                "school": "Hay Al Sharooq International School"
+            },
+            {
+                "City": "Muscat",
+                "school": "World School"
+            },
+            {
+                "City": "Muscat",
+                "school": "British School"
+            },
+            {
+                "City": "Muscat",
+                "school": "Ghars International"
+            },
+            {
+                "City": "Muscat",
+                "school": "Future Science International School"
+            },
+            {
+                "City": "Muscat",
+                "school": "Tawam International School, Buraimi"
+            },
+            {
+                "City": "Muscat",
+                "school": "Indian School Muscat"
+            },
+            {
+                "City": "Muscat",
+                "school": "Indian School Al Ghubra"
+            },
+            {
+                "City": "Muscat",
+                "school": "Indian School Al wadi Al kabir"
+            },
+            {
+                "City": "Muscat",
+                "school": "Indian School Darsait"
+            },
+            {
+                "City": "Muscat",
+                "school": "Indian School Al Seeb"
+            },
+            {
+                "City": "Muscat",
+                "school": "Indian School Al Maabeela"
+            },
+            {
+                "City": "Muscat",
+                "school": "Indian School Salalah"
+            },
+            {
+                "City": "Muscat",
+                "school": "Indian School Sohar"
+            },
+            {
+                "City": "Muscat",
+                "school": "Indian School Nizwa"
+            },
+            {
+                "City": "Muscat",
+                "school": "Indian School Muladha"
+            },
+            {
+                "City": "Muscat",
+                "school": "Indian School Sur"
+            },
+            {
+                "City": "Muscat",
+                "school": "Indian School IBRI"
+            },
+            {
+                "City": "Muscat",
+                "school": "Indian School IBRA"
+            },
+            {
+                "City": "Muscat",
+                "school": "Indian School JALAN"
+            },
+            {
+                "City": "Muscat",
+                "school": "Indian School Rustaq"
+            },
+            {
+                "City": "Muscat",
+                "school": "Indian School Khasab"
+            },
+            {
+                "City": "Muscat",
+                "school": "Indian School Al Buraimi"
+            },
+            {
+                "City": "Muscat",
+                "school": "Indian School Masirah"
+            },
+            {
+                "City": "Muscat",
+                "school": "Indian School Thumrait"
+            },
+            {
+                "City": "Muscat",
+                "school": "Indian School Saham"
+            },
+            {
+                "City": "Muscat",
+                "school": "Indian School Bousher"
+            }
+        ]
+    },
+    {
+        "country": "ZA",
+        "schools": [
+            {
+                "school": "Acacia Schools, Primary and High School",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Academia Private School",
+                "City": "Limpopo"
+            },
+            {
+                "school": "African Leadership Academy",
+                "City": "Gauteng"
+            },
+            {
+                "school": "African School For Excellence, Tsakane",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Aggeneys International Academy",
+                "City": "North Cape"
+            },
+            {
+                "school": "Aletheia Christian College",
+                "City": "KwaZulu-Natal"
+            },
+            {
+                "school": "Alma Mater International School",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Alpha and Omega Christian Academy (Cambridge section)",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Alpha Study Centre - Primary and Middle School Campus",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Alpha Study Centre - Senior Campus",
+                "City": "Gauteng"
+            },
+            {
+                "school": "American International School of Cape Town",
+                "City": "Western Cape"
+            },
+            {
+                "school": "American International School of Johannesburg (Johannesburg Campus)",
+                "City": "Gauteng"
+            },
+            {
+                "school": "American International School of Johannesburg (Pretoria School)",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Andrews Academy",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Ashton International College (Ballito)",
+                "City": "KwaZulu-Natal"
+            },
+            {
+                "school": "Ashton International College (Benoni)",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Ashton John's Private School",
+                "City": "North west"
+            },
+            {
+                "school": "Bellafides Private School",
+                "City": "Eastern Cape"
+            },
+            {
+                "school": "Bramble Hill International School",
+                "City": "Western Cape"
+            },
+            {
+                "school": "British International College South Africa, Pretoria Campus",
+                "City": "Gauteng"
+            },
+            {
+                "school": "British International College, Bryanston Campus",
+                "City": "Gauteng"
+            },
+            {
+                "school": "British International Preparatory School",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Cambridge Academy, Witbank",
+                "City": "Mpumalanga"
+            },
+            {
+                "school": "Canterbury Preparatory School",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Cape Town Torah High",
+                "City": "Western Cape"
+            },
+            {
+                "school": "Carlswald House Preparatory School",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Charter College",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Charter House Schools",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Charter House Schools",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Clift College International",
+                "City": "Western Cape"
+            },
+            {
+                "school": "Cooper College",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Cooper College",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Courtney House International School",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Crawford International School, Bedfordview",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Crawford International School, Bryanston",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Crawford International School, Fourways",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Crawford International School, Fourways",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Crawford International School, La Lucia",
+                "City": "KwaZulu-Natal"
+            },
+            {
+                "school": "Crawford International School, Lonehill (College)",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Crawford International School, Lonehill (Pre-Primary)",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Crawford International School, Lonehill (Preparatory)",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Crawford International School, North Coast",
+                "City": "KwaZulu-Natal"
+            },
+            {
+                "school": "Crawford International School, Pretoria",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Crawford International School, Ruimsig",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Crawford International School, Sandton (College)",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Crawford International School, Sandton (Pre-Primary and Preparatory)",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Dainfern College",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Destiny Christian Academy-Boksburg",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Dibber International Pre-School, Bedfordview",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Dibber International Pre-School, Brooklyn",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Dibber International Pre-schools, Bryanston",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Dibber International Pre-schools, Eldoraigne",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Dibber International Pre-schools, Fairlands",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Dibber International Pre-schools, Fourways",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Dibber International Pre-schools, Highveld",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Dibber International Pre-schools, Houghton",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Dibber International Pre-schools, Midrand",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Dibber International Pre-schools, Morningside",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Dibber International Pre-schools, Rivonia",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Dibber International Pre-schools, Silverlakes",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Dios Los Ninos",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Durban High School (Cambridge & Nonpareil Academy)",
+                "City": "KwaZulu-Natal"
+            },
+            {
+                "school": "Education Styled Integration",
+                "City": "Gauteng"
+            },
+            {
+                "school": "El Shaddai Christian School",
+                "City": "Western Cape"
+            },
+            {
+                "school": "ESCA Wanderers",
+                "City": "Gauteng"
+            },
+            {
+                "school": "ESCA Wanderers",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Excelsior Academic College",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Generation Schools, Hermanus Campus",
+                "City": "Western Cape"
+            },
+            {
+                "school": "Generation Schools, Imhoff Campus",
+                "City": "Western Cape"
+            },
+            {
+                "school": "Generation Schools, Melkbos Campus",
+                "City": "Western Cape"
+            },
+            {
+                "school": "Generation Schools, Sandown",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Generation Schools, Somerset west Campus",
+                "City": "Western Cape"
+            },
+            {
+                "school": "Generation Schools, Sunningdale Campus",
+                "City": "Western Cape"
+            },
+            {
+                "school": "Glenwood High School",
+                "City": "KwaZulu-Natal"
+            },
+            {
+                "school": "Green School South Africa",
+                "City": "Western Cape"
+            },
+            {
+                "school": "Greenwood Bay College",
+                "City": "Western Cape"
+            },
+            {
+                "school": "Hilton College",
+                "City": "KwaZulu-Natal"
+            },
+            {
+                "school": "International School of Cape Town",
+                "City": "Western Cape"
+            },
+            {
+                "school": "International School of South Africa",
+                "City": "North West"
+            },
+            {
+                "school": "Keurbosch School",
+                "City": "Western Cape"
+            },
+            {
+                "school": "Klerksdorp Christian Academy",
+                "City": "North West"
+            },
+            {
+                "school": "Kroonstad Akademie",
+                "City": "Free State"
+            },
+            {
+                "school": "Liberte School",
+                "City": "Western Cape"
+            },
+            {
+                "school": "Lighthouse Academy",
+                "City": "Western Cape"
+            },
+            {
+                "school": "Lighthouse Cambridge International School",
+                "City": "Eastern Cape"
+            },
+            {
+                "school": "Lofdal Christian School",
+                "City": "North west"
+            },
+            {
+                "school": "Lonehill International Academy",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Lycee Francais du Cap Primary School",
+                "City": "Western Cape"
+            },
+            {
+                "school": "Lycee Francais du Cap Secondary School",
+                "City": "Western Cape"
+            },
+            {
+                "school": "Midrand Christian College",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Mokopane Destiny Academy",
+                "City": "Limpopo"
+            },
+            {
+                "school": "Montessori Academy and College",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Mountain Cambridge School",
+                "City": "North West"
+            },
+            {
+                "school": "North American International School",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Nova Pioneer, Boksburg Campus",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Nova Pioneer, Midrand Campus - Primary",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Nova Pioneer, Midrand Campus - Secondary",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Nova Pioneer, North Riding Campus",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Nova Pioneer, North Riding Campus",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Nova Pioneer, North Riding Campus",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Nova Pioneer, Ormonde Campus",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Nova Pioneer, Paulshof Campus",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Nova Pioneer, Ruimsig Campus - Primary",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Oriah Private School",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Parel Vallei High School",
+                "City": "Western Cape"
+            },
+            {
+                "school": "Peak Academy",
+                "City": "Western Cape"
+            },
+            {
+                "school": "Penryn College",
+                "City": "Mpumalanga"
+            },
+            {
+                "school": "Phyllis Jowell Jewish Day School",
+                "City": "Western Cape"
+            },
+            {
+                "school": "Poplar Academy",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Prestige College",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Pridwin Preparatory School",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Reddam House Durbanville Chesterhouse Campus (ELS & Prep)",
+                "City": "Western Cape"
+            },
+            {
+                "school": "Reddam House Durbanville Clara Anna Fontein Campus (College)",
+                "City": "Western Cape"
+            },
+            {
+                "school": "Redhill High School",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Redwood College",
+                "City": "KwaZulu-Natal"
+            },
+            {
+                "school": "Ridgefield Academy",
+                "City": "Free state"
+            },
+            {
+                "school": "Ridgeway College",
+                "City": "Limpopo"
+            },
+            {
+                "school": "Ridgeway Independent School",
+                "City": "Limpopo"
+            },
+            {
+                "school": "Ruimsig Academy",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Ruimsig Academy",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Ruimsig Montessori International School",
+                "City": "Gauteng"
+            },
+            {
+                "school": "SACS High School",
+                "City": "Western Cape"
+            },
+            {
+                "school": "Sagan Academy",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Somerset College Preparatory School",
+                "City": "Western Cape"
+            },
+            {
+                "school": "St Andrew's College",
+                "City": "Eastern Cape"
+            },
+            {
+                "school": "St Charles College",
+                "City": "KwaZulu-Natal"
+            },
+            {
+                "school": "St Cyprian's School",
+                "City": "Western Cape"
+            },
+            {
+                "school": "St James Preparatory School",
+                "City": "Gauteng"
+            },
+            {
+                "school": "St John's College",
+                "City": "Gauteng"
+            },
+            {
+                "school": "St Michael's School (Learning Center)",
+                "City": "North west"
+            },
+            {
+                "school": "St Stithians Junior Prep",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Study House",
+                "City": "Western Cape"
+            },
+            {
+                "school": "Summerhill School",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Taal-Net Beula-Park Meadowdale",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Taal-Net Kempton Park",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Taal-Net Midrand",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Taal-Net Pretoria",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Taal-Net Randburg",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Taal-Net Roodeport",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Taal-Net Tuffontein",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Taroko School",
+                "City": "Gauteng"
+            },
+            {
+                "school": "The British Academy, Brooklyn Campus",
+                "City": "Gauteng"
+            },
+            {
+                "school": "The Diocesan School for Girls",
+                "City": "Western Cape"
+            },
+            {
+                "school": "The Northwood Cambridge Academy",
+                "City": "KwaZulu-Natal"
+            },
+            {
+                "school": "Umdoni Christian Academy",
+                "City": "Kwa Zulu-Natal"
+            },
+            {
+                "school": "Village Montessori School",
+                "City": "Gauteng"
+            },
+            {
+                "school": "Wembley College",
+                "City": "KwaZulu-Natal"
+            }
+        ]
+    },
+    {
+        "country": "KE",
+        "schools": [
+            {
+                "school": "Braeburn Garden Estate International School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Braeburn Kisumu International School (BKIS)",
+                "City": "Kisumu"
+            },
+            {
+                "school": "Braeburn Mombasa",
+                "City": "Mombasa"
+            },
+            {
+                "school": "Braeburn Nanyuki International School",
+                "City": "Nanyuki"
+            },
+            {
+                "school": "Braeburn School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Braeside School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Braeside Thika",
+                "City": "Thika"
+            },
+            {
+                "school": "Brookhouse School, Karen Campus",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Brookhouse School, Runda Campus",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Brookhurst International School, Kiserian Campus",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Brookhurst International School, Lavington Campus",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Brookshine School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Brookside International School, Redhill",
+                "City": "Limuru"
+            },
+            {
+                "school": "Brookside International School, Westlands",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Cavina School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Crawford International School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Dukesbridge Gigiri Montessori",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Dukesbridge Kitisuru",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Durham International School (Nursery & Pre-Prep School)",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Durham International School Nairobi (Prep and Senior School)",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Etham International School",
+                "City": "Eldoret"
+            },
+            {
+                "school": "Fairmonts International School",
+                "City": "Kisii"
+            },
+            {
+                "school": "Freedom International School - Africa",
+                "City": "Nakuru"
+            },
+            {
+                "school": "Greensteds International School",
+                "City": "Nakuru"
+            },
+            {
+                "school": "Greenwood Groove International School",
+                "City": "Mombasa"
+            },
+            {
+                "school": "Harton Grange Academy",
+                "City": "Eldoret"
+            },
+            {
+                "school": "Harton Grange Academy, Elgon View",
+                "City": "Eldoret"
+            },
+            {
+                "school": "Hillcrest International Schools",
+                "City": "Nairobi"
+            },
+            {
+                "school": "HOLGED US Curriculum School (name to be confirmed)",
+                "City": "(unknown)"
+            },
+            {
+                "school": "International School of Kenya",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Jaffery Academy (Nursery & Primary School)",
+                "City": "Mombasa"
+            },
+            {
+                "school": "Jaffery Academy (Secondary School)",
+                "City": "Mombasa"
+            },
+            {
+                "school": "Jalaram Academy",
+                "City": "Kisumu"
+            },
+            {
+                "school": "Juja Preparatory & Senior Schools",
+                "City": "Kalimoni"
+            },
+            {
+                "school": "Kabete Junior Academy",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Karibu Kileleshwa Academy",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Kenton College Preparatory School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Kenya Community Centre for Learning",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Kestrel Manor School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Kinderworld International School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Kiota School, Karen",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Kiota School, Kasuku",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Kisumu Junior Academy",
+                "City": "Kisumu"
+            },
+            {
+                "school": "Kisumu Senior Academy",
+                "City": "Kisumu"
+            },
+            {
+                "school": "Kitengela International Schools (Main Campus)",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Kivukoni School",
+                "City": "Kilifi"
+            },
+            {
+                "school": "Kyuna Kindergarten",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Laiser Hill Academy",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Light International School, Malindi",
+                "City": "Malindi"
+            },
+            {
+                "school": "Light International School, Mombasa",
+                "City": "Mombasa"
+            },
+            {
+                "school": "Light International School, Nairobi",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Loreto Convent Msongari",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Lukenya Academy British Curriculum",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Lycee Denis Diderot - The French School of Nairobi",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Mahanaim International High School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Makini Cambridge School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Maple Bear School, Nairobi",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Maxwell Adventist Academy",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Melvin Jones Lions Academy",
+                "City": "Nakuru"
+            },
+            {
+                "school": "Memon Academy",
+                "City": "Mombasa"
+            },
+            {
+                "school": "Millennium Global International School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "MM Shah and MV Shah Academy",
+                "City": "Mombasa"
+            },
+            {
+                "school": "Montessori Learning Centre",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Mount Kenya Academy Senior School",
+                "City": "Nyeri"
+            },
+            {
+                "school": "MPESA Foundation Academy",
+                "City": "Thika"
+            },
+            {
+                "school": "Mudasa Academy, International School",
+                "City": "Kisumu"
+            },
+            {
+                "school": "Mudzini School",
+                "City": "Kilifi"
+            },
+            {
+                "school": "Mustard Seed International Schools",
+                "City": "Nakuru"
+            },
+            {
+                "school": "Nairobi Academy - Preparatory School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Nairobi Academy - Secondary School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Nairobi International School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Nairobi Jaffery Academy",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Naisula School - Kajiado",
+                "City": "Kajiado"
+            },
+            {
+                "school": "Naisula School - Tilisi",
+                "City": "Kiambu"
+            },
+            {
+                "school": "Nederlandse School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Nyahururu Elite Schools - Girls High School",
+                "City": "Nyeri"
+            },
+            {
+                "school": "Oshwal Academy Mombasa",
+                "City": "Mombasa"
+            },
+            {
+                "school": "Oshwal Academy Nairobi",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Pembroke House",
+                "City": "Gilgil"
+            },
+            {
+                "school": "Peponi House Preparatory School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Peponi School",
+                "City": "Ruiru"
+            },
+            {
+                "school": "Potterhouse School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Premier Academy",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Princeton Preparatory Schools",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Rift Valley Academy",
+                "City": "Kijabe"
+            },
+            {
+                "school": "Rophine International School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Rose of Sharon Academy Limited",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Rosslyn Academy",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Rudolf Steiner School, Mbagathi",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Rusinga School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "SABIS International School - Runda",
+                "City": "Nairobi"
+            },
+            {
+                "school": "School of the Nations, Kenya",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Shree Cutch Satsang Swaminarayan Academy",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Shree Cutchi Leva Petal Samaj School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Shree Swaminarayan Academy",
+                "City": "Mombasa"
+            },
+            {
+                "school": "St Andrew's School Turi",
+                "City": "Molo"
+            },
+            {
+                "school": "St Austin's Academy",
+                "City": "Nairobi"
+            },
+            {
+                "school": "St Christopher's International School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "St Lucie Kiriri Girls Secondary School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "St Mary's School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "St Nicholas Senior School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Still I Rise International School, Nairobi",
+                "City": "Nairobi"
+            },
+            {
+                "school": "The Aga Khan Academy, Mombasa",
+                "City": "Mombasa"
+            },
+            {
+                "school": "The Aga Khan Academy, Nairobi",
+                "City": "Nairobi"
+            },
+            {
+                "school": "The Aga Khan High School Nairobi",
+                "City": "Nairobi"
+            },
+            {
+                "school": "The Aga Khan Nursery School, Mombasa",
+                "City": "Mombasa"
+            },
+            {
+                "school": "The Banda School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "The Coast Academy",
+                "City": "Mombasa"
+            },
+            {
+                "school": "The Mombasa Academy",
+                "City": "Mombasa"
+            },
+            {
+                "school": "The Nairobi Leadership Academy",
+                "City": "Nairobi"
+            },
+            {
+                "school": "The Nairobi Waldorf School Trust, Karen Campus",
+                "City": "Nairobi"
+            },
+            {
+                "school": "The Nairobi Waldorf School Trust, Lavington Campus",
+                "City": "Nairobi"
+            },
+            {
+                "school": "The Riara International School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "The Vale School Muthaiga",
+                "City": "Nairobi"
+            },
+            {
+                "school": "TradeWinds Academy",
+                "City": "Diani"
+            },
+            {
+                "school": "Viraj International Academy",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Visionary School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "West Nairobi School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Woodcreek School",
+                "City": "Nairobi"
+            },
+            {
+                "school": "Woodland Star International School",
+                "City": "Nairobi"
+            }
+        ]
+    },
+    {
+        "country": "MY",
+        "schools": [
+            {
+                "City": "Kuala Lumpur",
+                "school": "Global Indian International School, Brickfields, Kuala Lumpur"
+            },
+            {
+                "City": "Singapore",
+                "school": "Global Indian International School, PG Smart Campus"
+            },
+            {
+                "City": "Singapore",
+                "school": "Global Indian International School, East Coast Campus"
+            },
+            {
+                "City": "Tokyo",
+                "school": "Global Indian International School, Nishikasai Campus"
+            }
+        ]
+    }
+]
