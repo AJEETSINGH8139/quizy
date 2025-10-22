@@ -507,14 +507,14 @@ const ProfilePage = () => {
                                             </span>
                                         </div>
 
-                                        {paymentInfoDB.billing.status !== 'success' && (
+                                        {/* {paymentInfoDB.billing.status !== 'success' && (
                                             <div className="pay-now-container">
                                                 <button disabled={paymentLoading} onClick={handlePayment}>
                                                     <BeatLoader size={10} loading={paymentLoading} />
                                                     {!paymentLoading && 'Pay Now'}
                                                 </button>
                                             </div>
-                                        )}
+                                        )} */}
                                     </div>
                                 </>
                             )}

@@ -32,11 +32,11 @@ const Header = () => {
 
             <div className={`links-container ${menuOpen ? 'open' : ''}`}>
                 <ul>
-                    <li className={`link ${pathname.includes('/quiz/mock') ? 'active' : ''}`}>
+                    {/* <li className={`link ${pathname.includes('/quiz/mock') ? 'active' : ''}`}>
                         <Link href="/quiz/mock/register" onClick={() => setMenuOpen(false)}>
                             Practice Quiz
                         </Link>
-                    </li>
+                    </li> */}
 
                     <li className={`link ${pathname === '/quiz/contest/rewards' ? 'active' : ''}`}>
                         <Link href="/quiz/contest/rewards" onClick={() => setMenuOpen(false)}>
